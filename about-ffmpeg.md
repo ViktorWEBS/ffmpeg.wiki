@@ -16,3 +16,9 @@
 # Ньюанси ffmpeg
 * **ffmpeg** використовує ядра процесора, тому бажано мати хороший процесор для кодування.
 * На 6 ядерному процесорі 3ГГц: 4k - зі швидкістю 0,3 (1год = 3,5 год), fhd - зі швидкістю 1,2 (1год = 50хв)
+
+# Tools
+* [ffmpeg](https://ffmpeg.org/ffmpeg.html) is a command line toolbox to manipulate, convert and stream multimedia content.
+* [ffplay](https://ffmpeg.org/ffplay.html) is a minimalistic multimedia player.
+* [ffprobe](https://ffmpeg.org/ffprobe.html) is a simple analysis tool to inspect multimedia content.
+* Additional small tools such as aviocat, ismindex and qt-faststart.
