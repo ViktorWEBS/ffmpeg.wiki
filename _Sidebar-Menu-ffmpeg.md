@@ -1,3 +1,3 @@
-Welcome to the ffmpeg wiki!
+**Sidebar Menu**
 
 * [[Про ffmpeg|about ffmpeg]]
