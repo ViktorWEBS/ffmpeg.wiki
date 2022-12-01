@@ -1,3 +1,3 @@
 Welcome to the ffmpeg wiki!
 
-Користуйтеся **Side bar menu** та **Pages**.
+Користуйтеся **[[Side bar menu|https://github.com/ViktorWEBS/ffmpeg/wiki/_Sidebar-Menu-ffmpeg/]]** та **Pages**.
