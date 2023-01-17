@@ -1,8 +1,6 @@
 **Встановлення ffmpeg**
 
-Заходимо на сайт [ffmpeg.org](https://ffmpeg.org/download.html#build-windows) та вибираємо установку для своєї операційної системи:
-
-**Завантажуємо останню версію**<br>
+Заходимо на сайт [ffmpeg.org](https://ffmpeg.org/download.html#build-windows) та вибираємо установку для своєї операційної системи, завантажуємо останню версію<br><br>
 **_Для Windows 10_**
 > 2021 | Win10 x64 | [Windows builds by BtbN](https://github.com/BtbN/FFmpeg-Builds/releases) | ffmpeg-N-100630-gd4902751cb-win64-gpl.zip
 
