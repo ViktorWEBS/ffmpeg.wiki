@@ -1,6 +1,6 @@
 **Встановлення ffmpeg**
 
-Заходимо на сайт [fmpeg.org](https://ffmpeg.org/download.html#build-windows) та вибираємо установку для своєї операційної системи:
+Заходимо на сайт [ffmpeg.org](https://ffmpeg.org/download.html#build-windows) та вибираємо установку для своєї операційної системи:
 
 **Завантажуємо останню версію**<br>
 **_Для Windows 10_**
