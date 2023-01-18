@@ -26,7 +26,7 @@
 * Коли необхідно користуватися **ffmpeg** - копіюємо **cmd — ярлик.lnk** в папку з відео і у ній запускаємо скопійований **cmd — ярлик.lnk**, та пишемо лише назву файла, а не весь шлях до файла. _НАЗВА ФАЙЛА БЕРЕТЬСЯ У ЛАПКИ І ПИШЕТЬСЯ З РОЗШИРЕННЯМ ФАЙЛА_
 8. Для _(SendTo)_ скопіювати **bat** пресеты в **ffmpeg**
 > Зручно в **Total commander** або у провіднику просто клікнути по відео- або аудіо-файлу і правою кнопкою миші вибрати **Send To** та необхідний **bat-пресет**, наприклад _convert to mp4_ (як ми назвали ярлик пресета).
-* [bat пресети](https://github.com/ViktorWEBS/ffmpeg): _Convert to mp4.bat, Convert to mp3.bat, Convert 4k to fhd mp4.bat, Convert DV-AVI to deinterlace 6M mp4.bat_
+* [bat пресети](https://github.com/ViktorWEBS/ffmpeg): _[Convert to mp4.bat](https://github.com/ViktorWEBS/ffmpeg/blob/main/Convert%20to%20mp4.bat), Convert to mp3.bat, Convert 4k to fhd mp4.bat, Convert DV-AVI to deinterlace 6M mp4.bat_
 * **preset.bat** скопіювати в папку **ffmpeg**
 * створити для кожного .bat пресету ярлик  (правою кнопкою **Создать ярлык**)
 * перемістити ярлики .bat файлів в папку **Send To Windows** (%userprofile%/SendTo) _(...\AppData\Roaming\Microsoft\Windows\SendTo)_
