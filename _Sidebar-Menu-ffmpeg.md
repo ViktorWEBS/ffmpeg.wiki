@@ -1,4 +1,4 @@
-**Side Bar Menu**
+# Side Bar Menu
 
 * [[Про ffmpeg|about ffmpeg]]
 * [[Встановлення|Setup]]
