@@ -1,4 +1,4 @@
-**Встановлення ffmpeg**
+## Встановлення ffmpeg
 
 1. Заходимо на сайт [nvidia.com](https://www.nvidia.com/Download/index.aspx?lang=en-us), вибираємо свою відеокарту, операційну систему, та Studio Driver для монтажа і встановлюємо останній драйвер.
 2. Заходимо на сайт [ffmpeg.org](https://ffmpeg.org/download.html#build-windows) та вибираємо установку для своєї операційної системи, завантажуємо останню версію<br><br>
@@ -6,6 +6,9 @@
 ***
 
 **_Для Windows 10_**
+
+***
+
 > 2021 | Win10 x64 | [Windows builds by BtbN](https://github.com/BtbN/FFmpeg-Builds/releases) | ffmpeg-N-100630-gd4902751cb-win64-gpl.zip
 
 1. Розпаковуємо архів **ffmpeg-N-...gpl.zip**
@@ -21,11 +24,14 @@
 * _Панель управления > Система > Дополнительные параметры системы > Переменные среды > Системные переменные_
 * _Path > Изменить > Создать > C:\ffmpeg\\_ (прописуємо шлях де знаходяться файли ffmpeg)
 * Якщо не має **PATHEXT** то створюємо: _Создать > Имя переменной: PATHEXT > Значение переменной: .EXE; .COM; (якщо **PATHEXT** є і в ній є **.EXE** та **.COM* то все так і залишаємо)_
+
+***
+
 5. Перевіряємо чи правильно **ffmpeg** установлено: **Win+R** > вводимо **cmd** > **OK**, запуститься командний рядок (cmd), вводимо `ffmpeg -version`. Якщо появилася інформація про версію і про параметри збірки значить фреймворк **ffmpeg** встановився правильно.
 
 ***
 
-6. Добавляємо усі файли для ffmpeg
+**6. Добавляємо усі файли для ffmpeg**
 * файли для **hls**: glfw-3.3.2.bin.WIN64
 * файли з папки **Source Code > ffmpeg-snapshot.tar** (на 2021й рік був цей архів)
 
@@ -40,7 +46,9 @@
 
 ***
 
-8. Для _(SendTo)_ скопіювати **bat** пресеты в **ffmpeg**
+**8. SendTo (Windows):**
+
+Для _(SendTo)_ скопіювати **bat** пресеты в **ffmpeg**
 > Зручно в **Total commander** або у провіднику просто клікнути по відео- або аудіо-файлу і правою кнопкою миші вибрати **Send To** та необхідний **bat-пресет**, наприклад _convert to mp4_ (як ми назвали ярлик пресета).
 * **[bat пресети](https://github.com/ViktorWEBS/ffmpeg/find/main)** _знаходяться у вкладці **Code**_<br>_[Convert to mp4.bat](https://github.com/ViktorWEBS/ffmpeg/blob/main/Convert%20to%20mp4.bat), [Convert to mp3.bat](https://github.com/ViktorWEBS/ffmpeg/blob/main/Convert%20to%20mp3.bat), [Convert 4k to fhd mp4.bat](https://github.com/ViktorWEBS/ffmpeg/blob/main/Convert%204k%20to%20fhd%20mp4.bat)_
 * **preset.bat** скопіювати в папку **ffmpeg**
