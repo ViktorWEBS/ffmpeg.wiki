@@ -1,7 +1,7 @@
 ## Встановлення ffmpeg
 
-**1.** Заходимо на сайт [nvidia.com](https://www.nvidia.com/Download/index.aspx?lang=en-us), вибираємо свою відеокарту, операційну систему, та Studio Driver для монтажа і встановлюємо останній драйвер.
-**2.** Заходимо на сайт [ffmpeg.org](https://ffmpeg.org/download.html#build-windows) та вибираємо установку для своєї операційної системи, завантажуємо останню версію<br><br>
+1. Заходимо на сайт [nvidia.com](https://www.nvidia.com/Download/index.aspx?lang=en-us), вибираємо свою відеокарту, операційну систему, та Studio Driver для монтажа і встановлюємо останній драйвер.
+2. Заходимо на сайт [ffmpeg.org](https://ffmpeg.org/download.html#build-windows) та вибираємо установку для своєї операційної системи, завантажуємо останню версію<br><br>
 
 ***
 
@@ -11,9 +11,9 @@
 
 > 2021 | Win10 x64 | [Windows builds by BtbN](https://github.com/BtbN/FFmpeg-Builds/releases) | ffmpeg-N-100630-gd4902751cb-win64-gpl.zip
 
-**1.** Розпаковуємо архів **ffmpeg-N-...gpl.zip**
-**2.** Створюємо папку **ffmpeg** у кореневій директорії на диску **С**, тобто _c:\ffmpeg\\_
-**3.** З папки **bin** переносимо файли: **ffmpeg.exe ffplay.exe ffprobe.exe** в створену папку **ffmpeg** на диску **C** _c:\ffmpeg\\_
+1. Розпаковуємо архів **ffmpeg-N-...gpl.zip**
+2. Створюємо папку **ffmpeg** у кореневій директорії на диску **С**, тобто _c:\ffmpeg\\_
+3. З папки **bin** переносимо файли: **ffmpeg.exe ffplay.exe ffprobe.exe** в створену папку **ffmpeg** на диску **C** _c:\ffmpeg\\_
 > можна скопіювати у папку _c:\Windows\System32\\_ але краще окремо на диску **C** зробити папку **ffmpeg**, щоб туди пізніше добавляти усі файли для ffmpeg.
 
 > Якщо ми раніше скопіювали файли **ffmpeg.exe ffplay.exe ffprobe.exe** в папку _c:\Windows\System32\\_ то видаляємо з неї ці три файла.
