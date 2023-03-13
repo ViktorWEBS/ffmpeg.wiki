@@ -28,6 +28,7 @@
 # Ньюанси ffmpeg
 * **ffmpeg** використовує ядра процесора, тому бажано мати хороший процесор для кодування.
 * На 6 ядерному процесорі 3ГГц: 4k - зі швидкістю 0,3 (1год = 3,5 год), fhd - зі швидкістю 1,2 (1год = 50хв)
+* За допомогою відеокарти кодується швидше, але необхідно встановити останній драйвер, для NVIDIA GeForce CTX 1650 необхідно встановити NVIDIA Studio Driver 471.41 або новіший.
 
 # Tools
 * [ffmpeg](https://ffmpeg.org/ffmpeg.html) is a command line toolbox to manipulate, convert and stream multimedia content.
