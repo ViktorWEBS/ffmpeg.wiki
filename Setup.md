@@ -32,6 +32,7 @@
 
 ***
 <details><summary><b>3. Перевіряємо чи правильно ffmpeg установлено</b></summary>
+<br>
 
 **Win+R** > вводимо **cmd** > **OK**, запуститься командний рядок (cmd), вводимо `ffmpeg -version`. Якщо появилася інформація про версію і про параметри збірки значить фреймворк **ffmpeg** встановився правильно.
 </details>
@@ -73,6 +74,7 @@
 
 ***
 <details><summary><b>7. Total Commander</b></summary>
+<br>
 
 ** У **Total Commander** через **Ctrl+D** добавляємо папку _c:\ffmpeg\\_ щоб швидко її відкривати.
 </details>
