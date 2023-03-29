@@ -1,6 +1,6 @@
 ## Встановлення ffmpeg
 
-1. Заходимо на сайт [nvidia.com](https://www.nvidia.com/Download/index.aspx?lang=en-us), вибираємо свою відеокарту, операційну систему, та Studio Driver для монтажа і встановлюємо останній драйвер.
+1. Заходимо на сайт [nvidia.com](https://www.nvidia.com/Download/index.aspx?lang=en-us), вибираємо свою відеокарту, операційну систему, та **Studio Driver** для монтажа і встановлюємо останній драйвер.
 2. Заходимо на сайт [ffmpeg.org](https://ffmpeg.org/download.html#build-windows) та вибираємо установку для своєї операційної системи, завантажуємо останню версію<br><br>
 
 <i>Для Windows 10</i>
